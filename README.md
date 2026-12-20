@@ -10,7 +10,7 @@
 
 | 平台 | 文件 | 大小 | 说明 |
 | --- | --- | --- | --- |
-| Windows 10/11 x64 | [`Kuaiji-Windows-x64.zip`](https://github.com/yuguo133/kuaiji-notes/releases/download/v1.4.3/Kuaiji-Windows-x64.zip) | 342.4 MB | 解压后双击 `快记.exe`，内置 Python 运行时和离线 OCR / 翻译模型 |
+| Windows 10/11 x64 | [`Kuaiji-Windows-x64.zip`](https://github.com/yuguo133/kuaiji-notes/releases/download/v1.4.3/Kuaiji-Windows-x64.zip) | 342.4 MB | 解压后双击 `快记.exe`，内置 Python 运行时和离线 OCR / 翻译模型；已包含工坊定型页、存入前预览和带按钮提示的 3 处修复 |
 | Android 8.0+ | [`Kuaiji-Android-1.4.3.apk`](https://github.com/yuguo133/kuaiji-notes/releases/download/v1.4.3/Kuaiji-Android-1.4.3.apk) | 96.6 MB | arm64-v8a / armeabi-v7a，debug 签名，覆盖安装旧版会保留并迁移数据 |
 
 也可以从 Release 页面直接下载。每个版本均附 SHA-256 校验值。
@@ -54,7 +54,7 @@
 
 ```text
 Kuaiji-Windows-x64.zip（原文件名：快记-Windows-x64-最新修复版.zip）
-SHA-256: bca495a736818565c80b9827d7a1fefa3c15dd140788e9ded851da4620b0ea62
+SHA-256: b33b3d39a69b88aebd74075aa9e5fc66184408aab0874c1961657aaeb4b5ec3e
 
 Kuaiji-Android-1.4.3.apk（原文件名：快记-Android-1.4.3.apk）
 SHA-256: 68081543c3cc2e3c2e3e2a05d0e5ab9ab6cb4311548ad9617ca8015c948c6824
