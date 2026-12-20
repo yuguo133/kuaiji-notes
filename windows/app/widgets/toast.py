@@ -250,6 +250,16 @@ class ActionToast(QFrame):
         if pw is not None and getattr(pw, "_toast", None) is self:
             pw._toast = None
 
+    def _rise(self, x: int, y: int, dy: int = 10):
+        """淡入时从下 10px 浮上来，和普通 Toast 保持一致的弹入反馈。"""
+        anim = QPropertyAnimation(self, b"pos", self)
+        anim.setDuration(ANIM_TOAST_IN)
+        anim.setStartValue(QPoint(x, y + dy))
+        anim.setEndValue(QPoint(x, y))
+        anim.setEasingCurve(QEasingCurve.OutCubic)
+        anim.start(QPropertyAnimation.DeleteWhenStopped)
+        self._pos_anim = anim
+
     def _fade(self, a: float, b: float, ms: int, close: bool = False):
         anim = QPropertyAnimation(self._effect, b"opacity", self)
         anim.setDuration(ms)
