@@ -1,0 +1,9 @@
+# 构建缓存与本地文件
+.gradle/
+.kotlin/
+.idea/
+**/build/
+local.properties
+
+# 完整离线模型随 Release 包提供（仓库内不重复存放）
+windows/app/models/*/model/model.bin

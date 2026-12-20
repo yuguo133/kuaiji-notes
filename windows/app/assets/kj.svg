@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240" fill="none">
+  <title>快记 KJ</title>
+  <!-- C 形环：26px 圆头圆弧，开口朝右上 -->
+  <path d="M137 40 A82 82 0 1 0 202 126"
+        stroke="#2B7FFF" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- 小写 j：直径 20 的圆点 + 22px 竖干与短左钩 -->
+  <circle cx="124" cy="64" r="10" fill="#2B7FFF"/>
+  <path d="M124 96 L124 148 C124 157 117 160 109 156"
+        stroke="#2B7FFF" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- K 的斜笔：j 下方的一笔大勾，右臂收在环内右侧，不碰圆点 -->
+  <path d="M96 146 L132 176 L174 134"
+        stroke="#2B7FFF" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

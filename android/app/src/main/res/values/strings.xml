@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">快记</string>
+    <string name="sc_quick">随手写</string>
+    <string name="sc_quick_long">新建一条草稿（随手写）</string>
+    <string name="sc_search">搜笔记</string>
+    <string name="sc_search_long">搜索笔记（支持 #标签）</string>
+    <string name="sc_clip">存剪贴板</string>
+    <string name="sc_clip_long">把剪贴板文字存进笔记库</string>
+    <string name="sc_review">笔记库</string>
+    <string name="sc_review_long">打开笔记库</string>
+</resources>

@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:shortcutId="quick_new"
+        android:enabled="true"
+        android:shortcutShortLabel="@string/sc_quick"
+        android:shortcutLongLabel="@string/sc_quick_long">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetPackage="com.kuaiji.app"
+            android:targetClass="com.kuaiji.app.ui.MainActivity">
+            <extra android:name="quick_new" android:value="true" />
+        </intent>
+    </shortcut>
+    <shortcut
+        android:shortcutId="search"
+        android:enabled="true"
+        android:shortcutShortLabel="@string/sc_search"
+        android:shortcutLongLabel="@string/sc_search_long">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetPackage="com.kuaiji.app"
+            android:targetClass="com.kuaiji.app.ui.MainActivity">
+            <extra android:name="open_search" android:value="true" />
+        </intent>
+    </shortcut>
+    <shortcut
+        android:shortcutId="clipboard_save"
+        android:enabled="true"
+        android:shortcutShortLabel="@string/sc_clip"
+        android:shortcutLongLabel="@string/sc_clip_long">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetPackage="com.kuaiji.app"
+            android:targetClass="com.kuaiji.app.ui.MainActivity">
+            <extra android:name="clipboard_save" android:value="true" />
+        </intent>
+    </shortcut>
+    <shortcut
+        android:shortcutId="review"
+        android:enabled="true"
+        android:shortcutShortLabel="@string/sc_review"
+        android:shortcutLongLabel="@string/sc_review_long">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetPackage="com.kuaiji.app"
+            android:targetClass="com.kuaiji.app.ui.MainActivity">
+            <extra android:name="tab" android:value="2" />
+        </intent>
+    </shortcut>
+</shortcuts>
