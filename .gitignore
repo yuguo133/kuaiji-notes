@@ -7,3 +7,7 @@ local.properties
 
 # 完整离线模型随 Release 包提供（仓库内不重复存放）
 windows/app/models/*/model/model.bin
+
+# Python 缓存
+__pycache__/
+*.pyc
