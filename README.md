@@ -10,8 +10,8 @@
 
 | 平台 | 文件 | 大小 | 说明 |
 | --- | --- | --- | --- |
-| Windows 10/11 x64 | `快记-Windows-x64-最新修复版.zip` | 342.4 MB | 解压后双击 `快记.exe`，内置 Python 运行时和离线 OCR / 翻译模型 |
-| Android 8.0+ | `快记-Android-1.4.3.apk` | 96.6 MB | arm64-v8a / armeabi-v7a，debug 签名，覆盖安装旧版会保留并迁移数据 |
+| Windows 10/11 x64 | [`Kuaiji-Windows-x64.zip`](https://github.com/yuguo133/kuaiji-notes/releases/download/v1.4.3/Kuaiji-Windows-x64.zip) | 342.4 MB | 解压后双击 `快记.exe`，内置 Python 运行时和离线 OCR / 翻译模型 |
+| Android 8.0+ | [`Kuaiji-Android-1.4.3.apk`](https://github.com/yuguo133/kuaiji-notes/releases/download/v1.4.3/Kuaiji-Android-1.4.3.apk) | 96.6 MB | arm64-v8a / armeabi-v7a，debug 签名，覆盖安装旧版会保留并迁移数据 |
 
 也可以从 Release 页面直接下载。每个版本均附 SHA-256 校验值。
 
@@ -40,23 +40,23 @@
 
 ### Windows
 
-1. 下载 `快记-Windows-x64-最新修复版.zip` 并完整解压到任意文件夹。
+1. 下载 `Kuaiji-Windows-x64.zip` 并完整解压到任意文件夹。
 2. 打开解压后的 `快记` 文件夹，双击 `快记.exe`。
 3. 详细操作和更新说明见压缩包内 `使用说明.txt`。
 
 ### Android
 
-1. 下载 `快记-Android-1.4.3.apk` 并安装（首次安装需允许「安装未知应用」）。
+1. 下载 `Kuaiji-Android-1.4.3.apk` 并安装（首次安装需允许「安装未知应用」）。
 2. 打开快记 → 右上角齿轮 → 悬浮球「去开启」→ 允许通知 → 开启「显示在其他应用上层」→ 返回点「开启悬浮球」。
 3. 按提示授予截屏和悬浮窗权限即可使用。详细说明见 [`android/README.md`](android/README.md)。
 
 ## 校验值
 
 ```text
-快记-Windows-x64-最新修复版.zip
+Kuaiji-Windows-x64.zip（原文件名：快记-Windows-x64-最新修复版.zip）
 SHA-256: bca495a736818565c80b9827d7a1fefa3c15dd140788e9ded851da4620b0ea62
 
-快记-Android-1.4.3.apk
+Kuaiji-Android-1.4.3.apk（原文件名：快记-Android-1.4.3.apk）
 SHA-256: 68081543c3cc2e3c2e3e2a05d0e5ab9ab6cb4311548ad9617ca8015c948c6824
 ```
 
